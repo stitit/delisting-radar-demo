@@ -1,0 +1,274 @@
+{
+  "package": "radar-st-source-20261208.zip",
+  "basis_commit": "5a23d1a97e53ccb5c9ab0b80b758277096cd3e0b",
+  "scope": "Complete current ST frontend source, public cohort data, reproducible adapters, configuration and audit outputs; original SQLite databases excluded",
+  "files": [
+    {
+      "path": "radar_st_pages/config/export.json",
+      "bytes": 313,
+      "sha256": "597b0e347032e874ba81818c0e7cfe1adb1f8bb2daf8ecf05c56e06c46e59c1e"
+    },
+    {
+      "path": "radar_st_pages/config/prediction_targets.json",
+      "bytes": 2829,
+      "sha256": "51918819c432dc6fc139bf923addf9578f6b136d3cba510af3e8fc6e4ac8c253"
+    },
+    {
+      "path": "radar_st_pages/docs/company_coverage.csv",
+      "bytes": 23366,
+      "sha256": "30d64d019371b208c069c3186ccc57066fda7de9d24cdc024d671dc5f5a7a6f9"
+    },
+    {
+      "path": "radar_st_pages/docs/evidence_selection.csv",
+      "bytes": 16709,
+      "sha256": "69ed9a26f95cf6cdfcc64dcabb5724c37809e751bf3425d553a9ec69f8c5abec"
+    },
+    {
+      "path": "radar_st_pages/docs/export_acceptance.json",
+      "bytes": 7109,
+      "sha256": "173d4d8f8f550d42a1e90e71d7ad1a3302d6141f7ad9e4189999140b254f0ce5"
+    },
+    {
+      "path": "radar_st_pages/docs/publication_receipt.json",
+      "bytes": 8821,
+      "sha256": "b9a8e868bffd028f12b011e3658e33bbae3e2465b77d6cfc8ab131e37c9333c2"
+    },
+    {
+      "path": "radar_st_pages/docs/site_manifest.json",
+      "bytes": 8307,
+      "sha256": "de3087c27e26a7f1f4480f780f108527095b55f66c002f087fc646dad5b1ac95"
+    },
+    {
+      "path": "radar_st_pages/docs/source_comparison.json",
+      "bytes": 1857,
+      "sha256": "347fac06a23b635e2cee14ddec1e20cc675c93ab22160ece92636722ce6c96fc"
+    },
+    {
+      "path": "radar_st_pages/docs/source_reconciliation.csv",
+      "bytes": 252,
+      "sha256": "9a8d431a08597291de0a615ffbaea4ed024861ef11509ab6f84f284d3b475789"
+    },
+    {
+      "path": "radar_st_pages/docs/static_acceptance.json",
+      "bytes": 533,
+      "sha256": "c8c02b6b498fcf0f868e85b1202f0c2d8aa30063958f2cf60b170c7c04265343"
+    },
+    {
+      "path": "radar_st_pages/docs/unresolved_issues.csv",
+      "bytes": 510793,
+      "sha256": "3fa570b1de8a0163767d03c19de2fd3ce9d358fd3cdf8314f3250950b4ccd7ff"
+    },
+    {
+      "path": "radar_st_pages/docs/发布验收.md",
+      "bytes": 3486,
+      "sha256": "c3eab688b4cb7d0f4544548cabb98455bcb4b0a1f013997e938a6ddce91280cd"
+    },
+    {
+      "path": "radar_st_pages/README.md",
+      "bytes": 4114,
+      "sha256": "6e5ff2467e3bfe68ca3a9515623c14ff8729b8633c3f0514aaeee53b5ffdcc81"
+    },
+    {
+      "path": "radar_st_pages/reference_mica/assets/app.js",
+      "bytes": 45370,
+      "sha256": "899a26783121ad2c5cdfe31b4ab48cfdfaf2bc553c900cab49e729ba1660f0e3"
+    },
+    {
+      "path": "radar_st_pages/reference_mica/index.html",
+      "bytes": 3629,
+      "sha256": "ec4cf7b34d3a3b55d48d47d32b9013b80c6b5c9a40c33d5fccde4eaa9c0b763d"
+    },
+    {
+      "path": "radar_st_pages/scripts/export_common.py",
+      "bytes": 10030,
+      "sha256": "7e7b9710910728b7b272c7b081cbbb431b52a32e6f9f3e8c62ed5c15a80551a1"
+    },
+    {
+      "path": "radar_st_pages/scripts/export_st.py",
+      "bytes": 14418,
+      "sha256": "1a0d707dbbf753bfdcae1afc6ba7b32bdec558adf751559dd2f37b886ef35d2d"
+    },
+    {
+      "path": "radar_st_pages/scripts/package_site.py",
+      "bytes": 2355,
+      "sha256": "30088f67f8151e3b5d66761ba7deeb371b700e3854338e8708e0a623d06a2ef4"
+    },
+    {
+      "path": "radar_st_pages/scripts/prepare_frontend.py",
+      "bytes": 12374,
+      "sha256": "16ffcb1ca2fe5938df3af7ccef1c4f5a1fc05403b29f92c3f07ec7a090886bd9"
+    },
+    {
+      "path": "radar_st_pages/scripts/test_st.cjs",
+      "bytes": 8442,
+      "sha256": "eef56a54edbffc108121697d9075677d30469c22cf70a75657e3c6148ed4355f"
+    },
+    {
+      "path": "radar_st_pages/scripts/verify_export.py",
+      "bytes": 4332,
+      "sha256": "6f37c468638e17e52df9277ee8b84319f29d1d249160af0a9f312042153a63b0"
+    },
+    {
+      "path": "radar_st_pages/site/.nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "radar_st_pages/site/assets/app.js",
+      "bytes": 46776,
+      "sha256": "240c37b73eba4d88d8c624b1e97f827a2cae4428f51dbf71f8c6db6b81dfafd3"
+    },
+    {
+      "path": "radar_st_pages/site/assets/pages.css",
+      "bytes": 1520,
+      "sha256": "e7a82b45d5228cf0c3aae0ed916727f7129129e226ca6a3def4ade71a2e35912"
+    },
+    {
+      "path": "radar_st_pages/site/assets/static-data.js",
+      "bytes": 9310,
+      "sha256": "906c7fe60ed8b8c0ece950637f0e858c214c81ccd4d77fde365079f80f7260e0"
+    },
+    {
+      "path": "radar_st_pages/site/assets/style.css",
+      "bytes": 23434,
+      "sha256": "88260e5ab5da66a6ce3463ea0f7f7b2a986e75a3f9e60fbd0cb9b0e795470e03"
+    },
+    {
+      "path": "radar_st_pages/site/assets/themes.css",
+      "bytes": 65103,
+      "sha256": "7a53928de5660183f9ba34ed8759118711226871e6f2894f51f0a72598609353"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/catalog.json",
+      "bytes": 61067,
+      "sha256": "de821a2ea9dd96377392ce252b71c0ea9bf20d471926ccbd1a0a7049df5b6c7a"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-00-684b9dabbd7c.json",
+      "bytes": 634567,
+      "sha256": "684b9dabbd7c31bb4181fdcd3e3625f1a19efc0bdfbef0b43c97426655edccd7"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-01-80962d51ecb8.json",
+      "bytes": 627031,
+      "sha256": "80962d51ecb8c8420f297e4b6172ace4b9c550f7b1813b5a1babc10d74bc1265"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-02-92945f212e4d.json",
+      "bytes": 436336,
+      "sha256": "92945f212e4df13bff84a13959acd25b95440e4cfd2bfbe61710ce46ee161558"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-03-522813010267.json",
+      "bytes": 634587,
+      "sha256": "522813010267e6cd2b91c555f9c4da5ff1a09251e7e1798cd18e6e6a4f7cacbf"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-04-d8ffb3607ce1.json",
+      "bytes": 1006472,
+      "sha256": "d8ffb3607ce1cfb32f8726c346e89027cad0fa38275e53a0e9219c7cda23f05d"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-05-a3e5614c4be3.json",
+      "bytes": 795571,
+      "sha256": "a3e5614c4be3bb03a4cbedc5ea1f0fae3fcda4f0a57e3c51001f974335506b9f"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-06-3ca3d596f70e.json",
+      "bytes": 731149,
+      "sha256": "3ca3d596f70e7fd4b1e1a83ae681d56bf285f51a4ec12837ef9cdea1eefd3af4"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-07-671f050a1c9d.json",
+      "bytes": 720362,
+      "sha256": "671f050a1c9d0142ca50358b5e505a542aa2acb2539c774a507d9bfc8434a621"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-08-7b3eefc5d767.json",
+      "bytes": 720526,
+      "sha256": "7b3eefc5d767d8297364603470721f0adc30a3541baf86c22886c6867ab9cf20"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-09-dfb4b269ccf2.json",
+      "bytes": 878312,
+      "sha256": "dfb4b269ccf2b6b43945509a04beaf9c2e686b8bbeb483bc9db1b66150515e6c"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-10-9043aa90d392.json",
+      "bytes": 803551,
+      "sha256": "9043aa90d3926883ed1de577e62e8872e583afbe4a73cf3a2f56908c21c6c1f6"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-11-10b5cf81915f.json",
+      "bytes": 596679,
+      "sha256": "10b5cf81915fad335bec1fe379f4ef481ff397c9ad4ff60f24a0e10437e20b7b"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-12-879c5de43233.json",
+      "bytes": 1079483,
+      "sha256": "879c5de43233d8e5ab0c24b43f296f4e527af133a33df4239ad1ba1331c90834"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-13-598749adf50e.json",
+      "bytes": 618041,
+      "sha256": "598749adf50ecda61150ca258bb2aac72dfbaf6780cfd993dcbc2659b724d573"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-14-2892c2673db1.json",
+      "bytes": 538138,
+      "sha256": "2892c2673db16b202fe13280e3ddfd0c984c2edd5a7f5e1074fbcbb252e2094e"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-15-c8acb391cf57.json",
+      "bytes": 651394,
+      "sha256": "c8acb391cf57d65a09bfe47d9303fcc55592aefab94400d92e0a128221f0aa2f"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-16-77dff8a026c2.json",
+      "bytes": 515919,
+      "sha256": "77dff8a026c29e98616c5c743fdac0b7319d776ba5ce4386bdc671b1d3813e15"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-17-ce3111f2c208.json",
+      "bytes": 980795,
+      "sha256": "ce3111f2c2083b693133517eebf53a8a7a9fadc6ca75ec483c4dffde71033426"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-18-3757d01b185d.json",
+      "bytes": 775222,
+      "sha256": "3757d01b185d174c7de75829b4bb3398d32114020cd548ec2eaf56ac22c217f2"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-19-6f144f8f8468.json",
+      "bytes": 378221,
+      "sha256": "6f144f8f8468e273517f5253b1be763efeed41e71faf1ebcb39048533d00a4b6"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/companies-20-45be7ebee3fa.json",
+      "bytes": 7828,
+      "sha256": "45be7ebee3fa0b597aa58fa5049d7edf69062431e2a47128310b70a7fc7e1eae"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/events-6a554ce8ed21.json",
+      "bytes": 1160965,
+      "sha256": "6a554ce8ed21486e12caa6dc0cf8385b7492c506c349545022126c0cb329d868"
+    },
+    {
+      "path": "radar_st_pages/site/data/st-20261208/routes-c60d75225bf1.json",
+      "bytes": 1791126,
+      "sha256": "c60d75225bf1f7ad9787d18593ca17768b646f6893e705cd8e82a19ce66de27c"
+    },
+    {
+      "path": "radar_st_pages/site/index.html",
+      "bytes": 3718,
+      "sha256": "84c9fcfb9683e1a4700e51f06c73958ba046bd620f418d27bf8ebd248dcca001"
+    },
+    {
+      "path": "radar_st_pages/site/README.md",
+      "bytes": 1660,
+      "sha256": "ce1d17818c248f7e17dbdfc7753427c947cd4cb31297615ee98a96c107bf5670"
+    }
+  ],
+  "zip_bytes": 2991052,
+  "zip_sha256": "8b2ce5db7d24db269ae11f536151bc7fa2cfbbf2017653daaf16cf9994b91c5f"
+}
